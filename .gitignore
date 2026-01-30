@@ -1,0 +1,88 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+build_temp/
+*.spec
+
+# 编译后的文件
+*.pyc
+*.pyo
+*.pyd
+
+# 虚拟环境
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 日志文件
+*.log
+*.log.*
+
+# 临时文件
+*.tmp
+*.temp
+
+# 备份文件
+*.bak
+*.backup
+*.orig
+
+# 可执行文件
+*.exe
+
+# 个人配置文件
+personal_config.json
+local_settings.py
+
+# 数据库文件
+*.db
+*.sqlite3
+
+# 测试相关
+test_*.py
+test/
+tests/
+
+# 项目特定
+plc_monitor.log
+test_report_*.txt
+__pycache__/
+
+# 音频占位文件（如果不想上传）
+audio/*.txt
+
+# 构建输出
+build/
+dist/

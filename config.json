@@ -1,0 +1,25 @@
+{
+    "plc_config": {
+        "ip_address": "192.168.0.3",
+        "port": 502,
+        "unit_id": 1,
+        "timeout": 5,
+        "retries": 3
+    },
+    "modbus_mapping": {
+        "coils_start": 0,
+        "inputs_start": 0,
+        "coil_count": 8,
+        "input_count": 49
+    },
+    "audio_config": {
+        "audio_folder": "audio",
+        "audio_enabled": true
+    },
+    "ui_config": {
+        "refresh_interval": 500,
+        "window_size": "1024x768",
+        "show_address": true,
+        "show_description": true
+    }
+}
